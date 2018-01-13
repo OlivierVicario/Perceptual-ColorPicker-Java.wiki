@@ -55,18 +55,19 @@ Changing the color code have two functions :
 
 The small snapshot export the colors as a png file :
 
-<div style="text-align: center;">![small](smallSnapshot.png "small")</div>
+![smallSnapshot](https://github.com/OlivierVicario/Perceptual-ColorPicker/blob/master/src/perceptualcolorpicker/help/smallSnapshot.png)
 
 <div style="text-align: left;">The wide snapshot export the whole window. That allows you to keep memory of how you got your theme and its characteristics.</div>
 
 ### Other commands
 
-<div style="text-align: center;">![bas](menuBas.png "bas")</div>
+![menuBas](https://github.com/OlivierVicario/Perceptual-ColorPicker/blob/master/src/perceptualcolorpicker/help/menuBas.png)
 
-<div style="text-align: left;">Copy : copy to the clipboard the web colors code.</div>
+Copy : copy to the clipboard the web colors code.
 
-<div style="text-align: left;">Light gray square button : change the background of the PerceptualColorPicker. It becomes a dark square button to go back to dark background.</div>
+Light gray square button : change the background of the PerceptualColorPicker. It becomes a dark square button to go back to dark background.
 
-<div style="text-align: center;">![clair](ensembleClair.png "clair")</div>
+![ensembleClair](https://github.com/OlivierVicario/Perceptual-ColorPicker/blob/master/src/perceptualcolorpicker/help/ensembleClair.png)
 
-</div>
+***
+Special thanks to Jarek Sacha and Bruce Lindbloom for color spaces convertion utility.
