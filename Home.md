@@ -70,4 +70,4 @@ Light gray square button : change the background of the PerceptualColorPicker. I
 ![ensembleClair](https://github.com/OlivierVicario/Perceptual-ColorPicker/blob/master/src/perceptualcolorpicker/help/ensembleClair.png)
 
 ***
-Special thanks to Jarek Sacha and Bruce Lindbloom for color spaces convertion utility.
+Special thanks to Jarek Sacha and Bruce Lindbloom for color spaces conversion utility.
