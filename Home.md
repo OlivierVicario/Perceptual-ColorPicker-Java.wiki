@@ -2,7 +2,7 @@
 
 ## Help Manual
 
-![ensemble](https://github.com/OlivierVicario/Perceptual-ColorPicker/blob/master/src/perceptualcolorpicker-java/help/ensemble.png)
+![ensemble](https://github.com/OlivierVicario/Perceptual-ColorPicker-Java/blob/master/src/perceptualcolorpicker/help/ensemble.png)
 
 PerceptualColorPicker is just a color picker like another one, except that it uses perceptual colors planes instead of sRGB and HLS/HSV planes as backgrounds. Before you use it, you should be familiar with perceptual colors **or not** because you just have to look at them for appreciate them. You should notice that the perceptual color system use in PerceptualColorPicker is CIE Lab and its polar coordinates  transformation CIE LcH. Unlike other color picker, PerceptualColorPicker use graphic tools to choose between 3 and 7 colors instead of only one.
 
@@ -11,7 +11,7 @@ Your are maybe impatient to use it and, in the same time, curious about how it w
 
 ### The planes menu
 
-![menuPlan](https://github.com/OlivierVicario/Perceptual-ColorPicker/blob/master/src/perceptualcolorpicker-java/help/menuPlan.png)
+![menuPlan](https://github.com/OlivierVicario/Perceptual-ColorPicker-Java/blob/master/src/perceptualcolorpicker/help/menuPlan.png)
 
 You may have already notice that colors are generally describe with tree numbers as they are tri-dimensionnal data. Unfortunately screen have only two dimensions. So we can only have two coordinates displayed on screen. We use a slider to go through the third one. Using CIE Lab and CIE Lch there are six planes which are those listed by the planes menu.
 
@@ -19,7 +19,7 @@ The first one is a/b which means that we have the "a" coordinate of CIE Lab for 
 
 ### The modes menu
 
-![menuMode](https://github.com/OlivierVicario/Perceptual-ColorPicker/blob/master/src/perceptualcolorpicker/help/menuMode.png)
+![menuMode](https://github.com/OlivierVicario/Perceptual-ColorPicker-Java/blob/master/src/perceptualcolorpicker/help/menuMode.png)
 
 There are two modes : ortho and contraste. Their names are not self explanatory. To understand what they mean it's necessary to remember that the goal of a color picker is to go through the whole set of colors which is a volume. When we have  a plane there are different ways to go through the volume with it. In PerceptiveColorPicker we use two ways :
 
@@ -30,7 +30,7 @@ There are two modes : ortho and contraste. Their names are not self explanatory.
 
 ### The tools menu
 
-![menuOutils](https://github.com/OlivierVicario/Perceptual-ColorPicker/blob/master/src/perceptualcolorpicker/help/menuOutils.png)
+![menuOutils](https://github.com/OlivierVicario/Perceptual-ColorPicker-Java/blob/master/src/perceptualcolorpicker/help/menuOutils.png)
 
 This menu provide intuitive tools. The tools look at the color what are below each circle they have. If a circle is out of the colors plane the tool see the background color below the circle. Because of the colors planes variations, the user must take care the tool he uses stays over them. The + and -, on the left, vary the number of divisions, from 3  to 7, for segment and quadratic and the number of sides for polygon.
 
@@ -42,7 +42,7 @@ This menu provide intuitive tools. The tools look at the color what are below ea
 
 ### The color code menu
 
-![menuColorCode](https://github.com/OlivierVicario/Perceptual-ColorPicker/blob/master/src/perceptualcolorpicker/help/menuColorCode.png)
+![menuColorCode](https://github.com/OlivierVicario/Perceptual-ColorPicker-Java/blob/master/src/perceptualcolorpicker/help/menuColorCode.png)
 
 Changing the color code have two functions :
 
@@ -51,7 +51,7 @@ Changing the color code have two functions :
 
 ### The snapshot menu
 
-![menuSnapshot](https://github.com/OlivierVicario/Perceptual-ColorPicker/blob/master/src/perceptualcolorpicker/help/menuSnapshot.png)
+![menuSnapshot](https://github.com/OlivierVicario/Perceptual-ColorPicker-Java/blob/master/src/perceptualcolorpicker/help/menuSnapshot.png)
 
 The small snapshot export the colors as a png file :
 
@@ -61,13 +61,13 @@ The small snapshot export the colors as a png file :
 
 ### Other commands
 
-![menuBas](https://github.com/OlivierVicario/Perceptual-ColorPicker/blob/master/src/perceptualcolorpicker/help/menuBas.png)
+![menuBas](https://github.com/OlivierVicario/Perceptual-ColorPicker-Java/blob/master/src/perceptualcolorpicker/help/menuBas.png)
 
 Copy : copy to the clipboard the web colors code.
 
 Light gray square button : change the background of the PerceptualColorPicker. It becomes a dark square button to go back to dark background.
 
-![ensembleClair](https://github.com/OlivierVicario/Perceptual-ColorPicker/blob/master/src/perceptualcolorpicker/help/ensembleClair.png)
+![ensembleClair](https://github.com/OlivierVicario/Perceptual-ColorPicker-Java/blob/master/src/perceptualcolorpicker/help/ensembleClair.png)
 
 ***
 Special thanks to Jarek Sacha and Bruce Lindbloom for color spaces conversion utility.
