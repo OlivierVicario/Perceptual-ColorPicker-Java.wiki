@@ -55,7 +55,7 @@ Changing the color code have two functions :
 
 The small snapshot export the colors as a png file :
 
-![smallSnapshot](https://github.com/OlivierVicario/Perceptual-ColorPicker/blob/master/src/perceptualcolorpicker/help/smallSnapshot.png)
+![smallSnapshot](https://github.com/OlivierVicario/Perceptual-ColorPicker-java/blob/master/src/perceptualcolorpicker/help/smallSnapshot.png)
 
 <div style="text-align: left;">The wide snapshot export the whole window. That allows you to keep memory of how you got your theme and its characteristics.</div>
 
